@@ -1,0 +1,31 @@
+## Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+## Environments
+.venv/
+venv/
+.env
+.python-version
+
+## Packaging
+build/
+dist/
+*.egg-info/
+
+## OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+## Training artifacts (keep only final adapter)
+outputs/checkpoints/
+
+## Evaluation artifacts (generated; report is kept)
+reports/predictions_*.jsonl
+reports/metrics.json
+
+## Ignore VS Code AI rules
+.github/instructions/codacy.instructions.md

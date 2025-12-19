@@ -1,0 +1,52 @@
+[
+  {
+    "instruction": "Add the two integers.",
+    "input": "a=17, b=25",
+    "output": "42"
+  },
+  {
+    "instruction": "Reverse the given string.",
+    "input": "stressed",
+    "output": "desserts"
+  },
+  {
+    "instruction": "Convert the text to title case.",
+    "input": "a quick brown fox",
+    "output": "A Quick Brown Fox"
+  },
+  {
+    "instruction": "Extract the email address from the text. If none, output NONE.",
+    "input": "Contact: jane.doe_77@example.com for details.",
+    "output": "jane.doe_77@example.com"
+  },
+  {
+    "instruction": "Classify the sentiment as positive or negative.",
+    "input": "I really enjoyed this product.",
+    "output": "positive"
+  },
+  {
+    "instruction": "Compute the remainder of a divided by b.",
+    "input": "a=29, b=6",
+    "output": "5"
+  },
+  {
+    "instruction": "Sort the numbers in ascending order separated by spaces.",
+    "input": "9 1 4 4 2",
+    "output": "1 2 4 4 9"
+  },
+  {
+    "instruction": "Return the number of vowels (a,e,i,o,u) in the text.",
+    "input": "documentation",
+    "output": "6"
+  },
+  {
+    "instruction": "Translate the word to Spanish.",
+    "input": "blue",
+    "output": "azul"
+  },
+  {
+    "instruction": "Normalize whitespace: collapse multiple spaces to one.",
+    "input": "Too    many     spaces",
+    "output": "Too many spaces"
+  }
+]

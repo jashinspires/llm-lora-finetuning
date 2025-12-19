@@ -1,0 +1,1000 @@
+{"instruction": "Convert the text to title case.", "input": "fine tuning inference", "output": "Fine Tuning Inference"}
+{"instruction": "Sort the numbers in ascending order separated by spaces.", "input": "5 10 13 7 8", "output": "5 7 8 10 13"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0360\ncontext=New incident reported.", "output": "DATA"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0020\ncontext=Regression after a deploy.", "output": "DATA"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0236\ncontext=Monitoring alert fired.", "output": "UI"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0117\ncontext=Customer escalated the issue.", "output": "AUTH"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0099\ncontext=Regression after a deploy.", "output": "OPS"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0036\ncontext=Monitoring alert fired.", "output": "DB"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0261\ncontext=Regression after a deploy.", "output": "NET"}
+{"instruction": "Compute the remainder of a divided by b.", "input": "a=431, b=18", "output": "17"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0015\ncontext=New incident reported.", "output": "UI"}
+{"instruction": "Return the number of vowels (a,e,i,o,u) in the text.", "input": "adapter", "output": "3"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0136\ncontext=New incident reported.", "output": "PAY"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0223\ncontext=Monitoring alert fired.", "output": "DB"}
+{"instruction": "Reverse the given string.", "input": "evaluation", "output": "noitaulave"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0262\ncontext=New incident reported.", "output": "AUTH"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0296\ncontext=Customer escalated the issue.", "output": "PAY"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0363\ncontext=Regression after a deploy.", "output": "NET"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0276\ncontext=Customer escalated the issue.", "output": "NET"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0036\ncontext=Monitoring alert fired.", "output": "DB"}
+{"instruction": "Compute the remainder of a divided by b.", "input": "a=339, b=28", "output": "3"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0154\ncontext=Intermittent failure observed.", "output": "NET"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0210\ncontext=Monitoring alert fired.", "output": "OPS"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0152\ncontext=Intermittent failure observed.", "output": "DATA"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0216\ncontext=Regression after a deploy.", "output": "API"}
+{"instruction": "Compute the remainder of a divided by b.", "input": "a=462, b=6", "output": "0"}
+{"instruction": "Add the two integers.", "input": "a=-23, b=3", "output": "-20"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0001\ncontext=Monitoring alert fired.", "output": "DB"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0221\ncontext=Intermittent failure observed.", "output": "UI"}
+{"instruction": "Add the two integers.", "input": "a=-18, b=19", "output": "1"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0346\ncontext=Customer escalated the issue.", "output": "DB"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0377\ncontext=Customer escalated the issue.", "output": "NET"}
+{"instruction": "Compute the remainder of a divided by b.", "input": "a=145, b=17", "output": "9"}
+{"instruction": "Compute the remainder of a divided by b.", "input": "a=317, b=11", "output": "9"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0385\ncontext=Customer escalated the issue.", "output": "DATA"}
+{"instruction": "Compute the remainder of a divided by b.", "input": "a=115, b=26", "output": "11"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0013\ncontext=New incident reported.", "output": "NET"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0244\ncontext=Intermittent failure observed.", "output": "ML"}
+{"instruction": "Return the number of vowels (a,e,i,o,u) in the text.", "input": "transformers", "output": "3"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0323\ncontext=Intermittent failure observed.", "output": "API"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0357\ncontext=Regression after a deploy.", "output": "SEC"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0125\ncontext=Customer escalated the issue.", "output": "ML"}
+{"instruction": "Compute the remainder of a divided by b.", "input": "a=2, b=29", "output": "2"}
+{"instruction": "Convert the text to title case.", "input": "tokenization quantization", "output": "Tokenization Quantization"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0357\ncontext=Intermittent failure observed.", "output": "SEC"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0286\ncontext=Customer escalated the issue.", "output": "DATA"}
+{"instruction": "Sort the numbers in ascending order separated by spaces.", "input": "14 4 14 16 17", "output": "4 14 14 16 17"}
+{"instruction": "Add the two integers.", "input": "a=93, b=13", "output": "106"}
+{"instruction": "Add the two integers.", "input": "a=84, b=29", "output": "113"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0281\ncontext=Regression after a deploy.", "output": "NET"}
+{"instruction": "Sort the numbers in ascending order separated by spaces.", "input": "14 8 7 20 8 16 15 20", "output": "7 8 8 14 15 16 20 20"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0226\ncontext=New incident reported.", "output": "PAY"}
+{"instruction": "Reverse the given string.", "input": "quantization", "output": "noitazitnauq"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0164\ncontext=Intermittent failure observed.", "output": "UI"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0078\ncontext=Customer escalated the issue.", "output": "ML"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0079\ncontext=Customer escalated the issue.", "output": "PAY"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0209\ncontext=Monitoring alert fired.", "output": "UI"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0213\ncontext=New incident reported.", "output": "DATA"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0216\ncontext=Regression after a deploy.", "output": "API"}
+{"instruction": "Sort the numbers in ascending order separated by spaces.", "input": "18 12 15 0 11", "output": "0 11 12 15 18"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0200\ncontext=Regression after a deploy.", "output": "NET"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0377\ncontext=Intermittent failure observed.", "output": "NET"}
+{"instruction": "Normalize whitespace: collapse multiple spaces to one.", "input": "gradient    quantization    adapter", "output": "gradient quantization adapter"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0173\ncontext=Regression after a deploy.", "output": "ML"}
+{"instruction": "Reverse the given string.", "input": "gradient", "output": "tneidarg"}
+{"instruction": "Sort the numbers in ascending order separated by spaces.", "input": "12 18 18 0 2", "output": "0 2 12 18 18"}
+{"instruction": "Compute the remainder of a divided by b.", "input": "a=69, b=28", "output": "13"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0026\ncontext=Monitoring alert fired.", "output": "API"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0109\ncontext=Regression after a deploy.", "output": "SEC"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0390\ncontext=Regression after a deploy.", "output": "OPS"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0216\ncontext=Monitoring alert fired.", "output": "API"}
+{"instruction": "Return the number of vowels (a,e,i,o,u) in the text.", "input": "gradient", "output": "3"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0277\ncontext=New incident reported.", "output": "API"}
+{"instruction": "Translate the word to Spanish.", "input": "cat", "output": "gato"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0036\ncontext=New incident reported.", "output": "DB"}
+{"instruction": "Convert the text to title case.", "input": "quantization documentation", "output": "Quantization Documentation"}
+{"instruction": "Compute the remainder of a divided by b.", "input": "a=122, b=5", "output": "2"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0059\ncontext=Intermittent failure observed.", "output": "OPS"}
+{"instruction": "Extract the email address from the text. If none, output NONE.", "input": "Please reach me at alex99@test.co ASAP.", "output": "alex99@test.co"}
+{"instruction": "Convert the text to title case.", "input": "inference transformers", "output": "Inference Transformers"}
+{"instruction": "Convert the text to title case.", "input": "adapter transformers", "output": "Adapter Transformers"}
+{"instruction": "Add the two integers.", "input": "a=-21, b=47", "output": "26"}
+{"instruction": "Compute the remainder of a divided by b.", "input": "a=490, b=13", "output": "9"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0367\ncontext=Customer escalated the issue.", "output": "NET"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0354\ncontext=Customer escalated the issue.", "output": "OPS"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0396\ncontext=Monitoring alert fired.", "output": "DB"}
+{"instruction": "Return the number of vowels (a,e,i,o,u) in the text.", "input": "inference", "output": "4"}
+{"instruction": "Normalize whitespace: collapse multiple spaces to one.", "input": "evaluation    accumulation", "output": "evaluation accumulation"}
+{"instruction": "Compute the remainder of a divided by b.", "input": "a=35, b=17", "output": "1"}
+{"instruction": "Compute the remainder of a divided by b.", "input": "a=6, b=28", "output": "6"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0251\ncontext=New incident reported.", "output": "DATA"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0186\ncontext=Regression after a deploy.", "output": "ML"}
+{"instruction": "Reverse the given string.", "input": "tokenization", "output": "noitazinekot"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0268\ncontext=Monitoring alert fired.", "output": "OPS"}
+{"instruction": "Add the two integers.", "input": "a=37, b=98", "output": "135"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0224\ncontext=Intermittent failure observed.", "output": "PAY"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0126\ncontext=New incident reported.", "output": "DATA"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0231\ncontext=Customer escalated the issue.", "output": "NET"}
+{"instruction": "Convert the text to title case.", "input": "inference tokenization evaluation documentation", "output": "Inference Tokenization Evaluation Documentation"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0167\ncontext=Customer escalated the issue.", "output": "DB"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0182\ncontext=Monitoring alert fired.", "output": "UI"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0306\ncontext=Monitoring alert fired.", "output": "API"}
+{"instruction": "Add the two integers.", "input": "a=32, b=-52", "output": "-20"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0369\ncontext=Regression after a deploy.", "output": "SEC"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0389\ncontext=Customer escalated the issue.", "output": "NET"}
+{"instruction": "Reverse the given string.", "input": "gradient", "output": "tneidarg"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0009\ncontext=New incident reported.", "output": "DB"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0208\ncontext=Customer escalated the issue.", "output": "DATA"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0298\ncontext=Monitoring alert fired.", "output": "API"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0272\ncontext=Monitoring alert fired.", "output": "AUTH"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0382\ncontext=Intermittent failure observed.", "output": "NET"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0360\ncontext=Regression after a deploy.", "output": "DATA"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0129\ncontext=Customer escalated the issue.", "output": "NET"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0099\ncontext=Monitoring alert fired.", "output": "OPS"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0275\ncontext=Customer escalated the issue.", "output": "UI"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0379\ncontext=Regression after a deploy.", "output": "DB"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0302\ncontext=Intermittent failure observed.", "output": "NET"}
+{"instruction": "Add the two integers.", "input": "a=-75, b=-51", "output": "-126"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0185\ncontext=Customer escalated the issue.", "output": "SEC"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0363\ncontext=Intermittent failure observed.", "output": "NET"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0024\ncontext=New incident reported.", "output": "UI"}
+{"instruction": "Add the two integers.", "input": "a=78, b=-68", "output": "10"}
+{"instruction": "Compute the remainder of a divided by b.", "input": "a=385, b=16", "output": "1"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0007\ncontext=Intermittent failure observed.", "output": "DB"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0246\ncontext=Regression after a deploy.", "output": "DB"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0027\ncontext=Monitoring alert fired.", "output": "OPS"}
+{"instruction": "Extract the email address from the text. If none, output NONE.", "input": "Please reach me at jane.doe_77@example.com ASAP.", "output": "jane.doe_77@example.com"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0038\ncontext=Intermittent failure observed.", "output": "PAY"}
+{"instruction": "Compute the remainder of a divided by b.", "input": "a=27, b=5", "output": "2"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0289\ncontext=Monitoring alert fired.", "output": "DATA"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0128\ncontext=New incident reported.", "output": "DATA"}
+{"instruction": "Add the two integers.", "input": "a=6, b=55", "output": "61"}
+{"instruction": "Add the two integers.", "input": "a=58, b=-43", "output": "15"}
+{"instruction": "Convert the text to title case.", "input": "gradient inference adapter", "output": "Gradient Inference Adapter"}
+{"instruction": "Return the number of vowels (a,e,i,o,u) in the text.", "input": "tokenization", "output": "6"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0318\ncontext=New incident reported.", "output": "ML"}
+{"instruction": "Add the two integers.", "input": "a=89, b=-75", "output": "14"}
+{"instruction": "Extract the email address from the text. If none, output NONE.", "input": "Please reach me at support@mycompany.org ASAP.", "output": "support@mycompany.org"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0042\ncontext=Customer escalated the issue.", "output": "API"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0283\ncontext=New incident reported.", "output": "API"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0210\ncontext=Regression after a deploy.", "output": "OPS"}
+{"instruction": "Reverse the given string.", "input": "gradient", "output": "tneidarg"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0119\ncontext=Monitoring alert fired.", "output": "PAY"}
+{"instruction": "Reverse the given string.", "input": "gradient", "output": "tneidarg"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0120\ncontext=Monitoring alert fired.", "output": "API"}
+{"instruction": "Normalize whitespace: collapse multiple spaces to one.", "input": "tokenization      transformers  quantization", "output": "tokenization transformers quantization"}
+{"instruction": "Sort the numbers in ascending order separated by spaces.", "input": "2 1 5 9 19 18", "output": "1 2 5 9 18 19"}
+{"instruction": "Sort the numbers in ascending order separated by spaces.", "input": "3 14 9 12 8 16 17 15", "output": "3 8 9 12 14 15 16 17"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0307\ncontext=New incident reported.", "output": "API"}
+{"instruction": "Sort the numbers in ascending order separated by spaces.", "input": "19 8 0 2 7 18 18", "output": "0 2 7 8 18 18 19"}
+{"instruction": "Extract the email address from the text. If none, output NONE.", "input": "No email here, just plain text.", "output": "NONE"}
+{"instruction": "Compute the remainder of a divided by b.", "input": "a=137, b=19", "output": "4"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0388\ncontext=Customer escalated the issue.", "output": "AUTH"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0334\ncontext=Regression after a deploy.", "output": "UI"}
+{"instruction": "Sort the numbers in ascending order separated by spaces.", "input": "18 13 20 15 2 15", "output": "2 13 15 15 18 20"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0171\ncontext=Monitoring alert fired.", "output": "AUTH"}
+{"instruction": "Compute the remainder of a divided by b.", "input": "a=439, b=6", "output": "1"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0356\ncontext=Regression after a deploy.", "output": "UI"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0206\ncontext=Intermittent failure observed.", "output": "SEC"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0046\ncontext=Monitoring alert fired.", "output": "DATA"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0060\ncontext=Regression after a deploy.", "output": "DB"}
+{"instruction": "Return the number of vowels (a,e,i,o,u) in the text.", "input": "documentation", "output": "6"}
+{"instruction": "Compute the remainder of a divided by b.", "input": "a=277, b=15", "output": "7"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0097\ncontext=Intermittent failure observed.", "output": "ML"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0388\ncontext=Regression after a deploy.", "output": "AUTH"}
+{"instruction": "Compute the remainder of a divided by b.", "input": "a=389, b=2", "output": "1"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0282\ncontext=Customer escalated the issue.", "output": "NET"}
+{"instruction": "Sort the numbers in ascending order separated by spaces.", "input": "15 3 0 20 19 7 5 9", "output": "0 3 5 7 9 15 19 20"}
+{"instruction": "Add the two integers.", "input": "a=41, b=4", "output": "45"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0059\ncontext=Regression after a deploy.", "output": "OPS"}
+{"instruction": "Extract the email address from the text. If none, output NONE.", "input": "Please reach me at support@mycompany.org ASAP.", "output": "support@mycompany.org"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0367\ncontext=Monitoring alert fired.", "output": "NET"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0140\ncontext=Regression after a deploy.", "output": "OPS"}
+{"instruction": "Return the number of vowels (a,e,i,o,u) in the text.", "input": "gradient", "output": "3"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0283\ncontext=Customer escalated the issue.", "output": "API"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0307\ncontext=Intermittent failure observed.", "output": "API"}
+{"instruction": "Convert the text to title case.", "input": "transformers adapter", "output": "Transformers Adapter"}
+{"instruction": "Convert the text to title case.", "input": "evaluation accumulation adapter", "output": "Evaluation Accumulation Adapter"}
+{"instruction": "Normalize whitespace: collapse multiple spaces to one.", "input": "adapter     gradient    fine-tuning   quantization", "output": "adapter gradient fine-tuning quantization"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0391\ncontext=Intermittent failure observed.", "output": "SEC"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0165\ncontext=Customer escalated the issue.", "output": "API"}
+{"instruction": "Translate the word to Spanish.", "input": "black", "output": "negro"}
+{"instruction": "Add the two integers.", "input": "a=-41, b=98", "output": "57"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0163\ncontext=Regression after a deploy.", "output": "NET"}
+{"instruction": "Reverse the given string.", "input": "tokenization", "output": "noitazinekot"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0340\ncontext=Customer escalated the issue.", "output": "OPS"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0019\ncontext=Customer escalated the issue.", "output": "NET"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0303\ncontext=Monitoring alert fired.", "output": "API"}
+{"instruction": "Return the number of vowels (a,e,i,o,u) in the text.", "input": "gradient", "output": "3"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0234\ncontext=New incident reported.", "output": "DB"}
+{"instruction": "Reverse the given string.", "input": "tokenization", "output": "noitazinekot"}
+{"instruction": "Return the number of vowels (a,e,i,o,u) in the text.", "input": "finetuning", "output": "4"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0136\ncontext=Monitoring alert fired.", "output": "PAY"}
+{"instruction": "Compute the remainder of a divided by b.", "input": "a=203, b=21", "output": "14"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0169\ncontext=Intermittent failure observed.", "output": "DB"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0163\ncontext=Regression after a deploy.", "output": "NET"}
+{"instruction": "Return the number of vowels (a,e,i,o,u) in the text.", "input": "documentation", "output": "6"}
+{"instruction": "Add the two integers.", "input": "a=-40, b=61", "output": "21"}
+{"instruction": "Reverse the given string.", "input": "adapter", "output": "retpada"}
+{"instruction": "Translate the word to Spanish.", "input": "red", "output": "rojo"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0051\ncontext=New incident reported.", "output": "OPS"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0356\ncontext=Monitoring alert fired.", "output": "UI"}
+{"instruction": "Sort the numbers in ascending order separated by spaces.", "input": "10 1 9 11 11", "output": "1 9 10 11 11"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0126\ncontext=Intermittent failure observed.", "output": "DATA"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0350\ncontext=Customer escalated the issue.", "output": "DB"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0041\ncontext=Intermittent failure observed.", "output": "SEC"}
+{"instruction": "Return the number of vowels (a,e,i,o,u) in the text.", "input": "inference", "output": "4"}
+{"instruction": "Reverse the given string.", "input": "gradient", "output": "tneidarg"}
+{"instruction": "Sort the numbers in ascending order separated by spaces.", "input": "7 14 20 8 14 8", "output": "7 8 8 14 14 20"}
+{"instruction": "Compute the remainder of a divided by b.", "input": "a=460, b=26", "output": "18"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0148\ncontext=Intermittent failure observed.", "output": "UI"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0227\ncontext=Monitoring alert fired.", "output": "PAY"}
+{"instruction": "Translate the word to Spanish.", "input": "white", "output": "blanco"}
+{"instruction": "Compute the remainder of a divided by b.", "input": "a=217, b=23", "output": "10"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0155\ncontext=Customer escalated the issue.", "output": "API"}
+{"instruction": "Translate the word to Spanish.", "input": "house", "output": "casa"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0196\ncontext=Intermittent failure observed.", "output": "DATA"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0152\ncontext=Monitoring alert fired.", "output": "DATA"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0338\ncontext=Regression after a deploy.", "output": "ML"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0290\ncontext=New incident reported.", "output": "DB"}
+{"instruction": "Sort the numbers in ascending order separated by spaces.", "input": "9 7 19 11 7 20 6 19", "output": "6 7 7 9 11 19 19 20"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0387\ncontext=Customer escalated the issue.", "output": "PAY"}
+{"instruction": "Compute the remainder of a divided by b.", "input": "a=462, b=21", "output": "0"}
+{"instruction": "Compute the remainder of a divided by b.", "input": "a=158, b=26", "output": "2"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0297\ncontext=Monitoring alert fired.", "output": "DB"}
+{"instruction": "Convert the text to title case.", "input": "adapter evaluation", "output": "Adapter Evaluation"}
+{"instruction": "Convert the text to title case.", "input": "quantization fine tuning", "output": "Quantization Fine Tuning"}
+{"instruction": "Normalize whitespace: collapse multiple spaces to one.", "input": "accumulation  inference   adapter    tokenization", "output": "accumulation inference adapter tokenization"}
+{"instruction": "Classify the sentiment as positive or negative.", "input": "Amazing quality for the price.", "output": "positive"}
+{"instruction": "Normalize whitespace: collapse multiple spaces to one.", "input": "transformers      fine-tuning      quantization    tokenization     evaluation", "output": "transformers fine-tuning quantization tokenization evaluation"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0203\ncontext=New incident reported.", "output": "UI"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0064\ncontext=Regression after a deploy.", "output": "OPS"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0384\ncontext=Monitoring alert fired.", "output": "API"}
+{"instruction": "Add the two integers.", "input": "a=63, b=-5", "output": "58"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0120\ncontext=Regression after a deploy.", "output": "API"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0288\ncontext=Monitoring alert fired.", "output": "NET"}
+{"instruction": "Sort the numbers in ascending order separated by spaces.", "input": "20 2 20 14 9 20", "output": "2 9 14 20 20 20"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0072\ncontext=New incident reported.", "output": "DB"}
+{"instruction": "Extract the email address from the text. If none, output NONE.", "input": "Please reach me at contact_us@domain.net ASAP.", "output": "contact_us@domain.net"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0121\ncontext=Intermittent failure observed.", "output": "DB"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0233\ncontext=Monitoring alert fired.", "output": "SEC"}
+{"instruction": "Compute the remainder of a divided by b.", "input": "a=380, b=23", "output": "12"}
+{"instruction": "Extract the email address from the text. If none, output NONE.", "input": "Please reach me at support@mycompany.org ASAP.", "output": "support@mycompany.org"}
+{"instruction": "Sort the numbers in ascending order separated by spaces.", "input": "15 19 13 8 1", "output": "1 8 13 15 19"}
+{"instruction": "Reverse the given string.", "input": "quantization", "output": "noitazitnauq"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0121\ncontext=Monitoring alert fired.", "output": "DB"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0352\ncontext=Monitoring alert fired.", "output": "AUTH"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0331\ncontext=Monitoring alert fired.", "output": "AUTH"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0142\ncontext=Customer escalated the issue.", "output": "AUTH"}
+{"instruction": "Classify the sentiment as positive or negative.", "input": "Not as described.", "output": "negative"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0109\ncontext=Intermittent failure observed.", "output": "SEC"}
+{"instruction": "Classify the sentiment as positive or negative.", "input": "Amazing quality for the price.", "output": "positive"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0065\ncontext=Intermittent failure observed.", "output": "ML"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0392\ncontext=Intermittent failure observed.", "output": "NET"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0111\ncontext=Customer escalated the issue.", "output": "AUTH"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0076\ncontext=Intermittent failure observed.", "output": "UI"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0075\ncontext=Customer escalated the issue.", "output": "DATA"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0090\ncontext=New incident reported.", "output": "DB"}
+{"instruction": "Compute the remainder of a divided by b.", "input": "a=13, b=5", "output": "3"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0122\ncontext=Intermittent failure observed.", "output": "PAY"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0090\ncontext=Monitoring alert fired.", "output": "DB"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0380\ncontext=Regression after a deploy.", "output": "AUTH"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0382\ncontext=New incident reported.", "output": "NET"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0399\ncontext=Monitoring alert fired.", "output": "PAY"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0056\ncontext=Regression after a deploy.", "output": "DB"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0315\ncontext=New incident reported.", "output": "PAY"}
+{"instruction": "Reverse the given string.", "input": "accumulation", "output": "noitalumucca"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0330\ncontext=New incident reported.", "output": "OPS"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0246\ncontext=Regression after a deploy.", "output": "DB"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0056\ncontext=Regression after a deploy.", "output": "DB"}
+{"instruction": "Reverse the given string.", "input": "gradient", "output": "tneidarg"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0042\ncontext=Monitoring alert fired.", "output": "API"}
+{"instruction": "Add the two integers.", "input": "a=-84, b=-68", "output": "-152"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0325\ncontext=Intermittent failure observed.", "output": "DB"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0167\ncontext=Regression after a deploy.", "output": "DB"}
+{"instruction": "Translate the word to Spanish.", "input": "water", "output": "agua"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0259\ncontext=Intermittent failure observed.", "output": "UI"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0360\ncontext=New incident reported.", "output": "DATA"}
+{"instruction": "Return the number of vowels (a,e,i,o,u) in the text.", "input": "accumulation", "output": "6"}
+{"instruction": "Reverse the given string.", "input": "quantization", "output": "noitazitnauq"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0117\ncontext=Regression after a deploy.", "output": "AUTH"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0233\ncontext=Regression after a deploy.", "output": "SEC"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0049\ncontext=Monitoring alert fired.", "output": "DB"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0341\ncontext=Monitoring alert fired.", "output": "API"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0079\ncontext=Regression after a deploy.", "output": "PAY"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0044\ncontext=New incident reported.", "output": "NET"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0382\ncontext=Monitoring alert fired.", "output": "NET"}
+{"instruction": "Normalize whitespace: collapse multiple spaces to one.", "input": "inference     accumulation", "output": "inference accumulation"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0063\ncontext=Regression after a deploy.", "output": "PAY"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0341\ncontext=Regression after a deploy.", "output": "API"}
+{"instruction": "Return the number of vowels (a,e,i,o,u) in the text.", "input": "documentation", "output": "6"}
+{"instruction": "Classify the sentiment as positive or negative.", "input": "It broke after one day.", "output": "negative"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0260\ncontext=Customer escalated the issue.", "output": "PAY"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0247\ncontext=Customer escalated the issue.", "output": "ML"}
+{"instruction": "Return the number of vowels (a,e,i,o,u) in the text.", "input": "evaluation", "output": "6"}
+{"instruction": "Return the number of vowels (a,e,i,o,u) in the text.", "input": "evaluation", "output": "6"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0143\ncontext=Intermittent failure observed.", "output": "DATA"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0220\ncontext=Intermittent failure observed.", "output": "PAY"}
+{"instruction": "Classify the sentiment as positive or negative.", "input": "Terrible experience overall.", "output": "negative"}
+{"instruction": "Compute the remainder of a divided by b.", "input": "a=285, b=1", "output": "0"}
+{"instruction": "Add the two integers.", "input": "a=68, b=77", "output": "145"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0093\ncontext=Monitoring alert fired.", "output": "SEC"}
+{"instruction": "Reverse the given string.", "input": "adapter", "output": "retpada"}
+{"instruction": "Sort the numbers in ascending order separated by spaces.", "input": "0 5 4 18 12 2 4", "output": "0 2 4 4 5 12 18"}
+{"instruction": "Convert the text to title case.", "input": "transformers accumulation", "output": "Transformers Accumulation"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0215\ncontext=Regression after a deploy.", "output": "API"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0190\ncontext=Monitoring alert fired.", "output": "UI"}
+{"instruction": "Reverse the given string.", "input": "inference", "output": "ecnerefni"}
+{"instruction": "Add the two integers.", "input": "a=-87, b=-61", "output": "-148"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0317\ncontext=New incident reported.", "output": "OPS"}
+{"instruction": "Compute the remainder of a divided by b.", "input": "a=139, b=15", "output": "4"}
+{"instruction": "Compute the remainder of a divided by b.", "input": "a=248, b=20", "output": "8"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0140\ncontext=Customer escalated the issue.", "output": "OPS"}
+{"instruction": "Convert the text to title case.", "input": "evaluation tokenization", "output": "Evaluation Tokenization"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0348\ncontext=Intermittent failure observed.", "output": "OPS"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0342\ncontext=Monitoring alert fired.", "output": "DATA"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0203\ncontext=Intermittent failure observed.", "output": "UI"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0105\ncontext=Monitoring alert fired.", "output": "API"}
+{"instruction": "Extract the email address from the text. If none, output NONE.", "input": "No email here, just plain text.", "output": "NONE"}
+{"instruction": "Convert the text to title case.", "input": "evaluation transformers documentation", "output": "Evaluation Transformers Documentation"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0221\ncontext=Customer escalated the issue.", "output": "UI"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0273\ncontext=Customer escalated the issue.", "output": "UI"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0343\ncontext=Monitoring alert fired.", "output": "NET"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0380\ncontext=New incident reported.", "output": "AUTH"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0236\ncontext=New incident reported.", "output": "UI"}
+{"instruction": "Return the number of vowels (a,e,i,o,u) in the text.", "input": "inference", "output": "4"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0208\ncontext=Regression after a deploy.", "output": "DATA"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0208\ncontext=New incident reported.", "output": "DATA"}
+{"instruction": "Classify the sentiment as positive or negative.", "input": "Exceeded my expectations.", "output": "positive"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0354\ncontext=Monitoring alert fired.", "output": "OPS"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0055\ncontext=Customer escalated the issue.", "output": "UI"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0206\ncontext=Intermittent failure observed.", "output": "SEC"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0159\ncontext=Monitoring alert fired.", "output": "DB"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0399\ncontext=Customer escalated the issue.", "output": "PAY"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0325\ncontext=New incident reported.", "output": "DB"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0100\ncontext=Monitoring alert fired.", "output": "AUTH"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0331\ncontext=Customer escalated the issue.", "output": "AUTH"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0075\ncontext=Monitoring alert fired.", "output": "DATA"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0309\ncontext=Customer escalated the issue.", "output": "SEC"}
+{"instruction": "Convert the text to title case.", "input": "transformers fine tuning gradient quantization", "output": "Transformers Fine Tuning Gradient Quantization"}
+{"instruction": "Convert the text to title case.", "input": "gradient evaluation accumulation transformers", "output": "Gradient Evaluation Accumulation Transformers"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0241\ncontext=Regression after a deploy.", "output": "PAY"}
+{"instruction": "Compute the remainder of a divided by b.", "input": "a=407, b=9", "output": "2"}
+{"instruction": "Add the two integers.", "input": "a=-10, b=29", "output": "19"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0237\ncontext=Regression after a deploy.", "output": "UI"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0189\ncontext=Monitoring alert fired.", "output": "DB"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0047\ncontext=Intermittent failure observed.", "output": "DB"}
+{"instruction": "Add the two integers.", "input": "a=-2, b=18", "output": "16"}
+{"instruction": "Add the two integers.", "input": "a=89, b=-90", "output": "-1"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0293\ncontext=Customer escalated the issue.", "output": "API"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0244\ncontext=Intermittent failure observed.", "output": "ML"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0032\ncontext=Regression after a deploy.", "output": "OPS"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0176\ncontext=New incident reported.", "output": "OPS"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0089\ncontext=New incident reported.", "output": "OPS"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0225\ncontext=Regression after a deploy.", "output": "SEC"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0313\ncontext=Customer escalated the issue.", "output": "UI"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0145\ncontext=Regression after a deploy.", "output": "OPS"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0174\ncontext=Intermittent failure observed.", "output": "DATA"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0324\ncontext=Monitoring alert fired.", "output": "API"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0049\ncontext=Intermittent failure observed.", "output": "DB"}
+{"instruction": "Compute the remainder of a divided by b.", "input": "a=145, b=9", "output": "1"}
+{"instruction": "Reverse the given string.", "input": "inference", "output": "ecnerefni"}
+{"instruction": "Return the number of vowels (a,e,i,o,u) in the text.", "input": "evaluation", "output": "6"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0340\ncontext=Customer escalated the issue.", "output": "OPS"}
+{"instruction": "Sort the numbers in ascending order separated by spaces.", "input": "20 12 4 19 2 9 17", "output": "2 4 9 12 17 19 20"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0169\ncontext=Customer escalated the issue.", "output": "DB"}
+{"instruction": "Compute the remainder of a divided by b.", "input": "a=424, b=24", "output": "16"}
+{"instruction": "Translate the word to Spanish.", "input": "water", "output": "agua"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0344\ncontext=Regression after a deploy.", "output": "DATA"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0010\ncontext=Monitoring alert fired.", "output": "API"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0110\ncontext=Monitoring alert fired.", "output": "UI"}
+{"instruction": "Extract the email address from the text. If none, output NONE.", "input": "Please reach me at support@mycompany.org ASAP.", "output": "support@mycompany.org"}
+{"instruction": "Translate the word to Spanish.", "input": "green", "output": "verde"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0052\ncontext=Intermittent failure observed.", "output": "API"}
+{"instruction": "Convert the text to title case.", "input": "accumulation documentation evaluation tokenization", "output": "Accumulation Documentation Evaluation Tokenization"}
+{"instruction": "Add the two integers.", "input": "a=52, b=-4", "output": "48"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0093\ncontext=Intermittent failure observed.", "output": "SEC"}
+{"instruction": "Normalize whitespace: collapse multiple spaces to one.", "input": "gradient   documentation      tokenization", "output": "gradient documentation tokenization"}
+{"instruction": "Reverse the given string.", "input": "gradient", "output": "tneidarg"}
+{"instruction": "Add the two integers.", "input": "a=92, b=91", "output": "183"}
+{"instruction": "Normalize whitespace: collapse multiple spaces to one.", "input": "accumulation    quantization  adapter", "output": "accumulation quantization adapter"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0293\ncontext=Regression after a deploy.", "output": "API"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0145\ncontext=Regression after a deploy.", "output": "OPS"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0215\ncontext=Customer escalated the issue.", "output": "API"}
+{"instruction": "Normalize whitespace: collapse multiple spaces to one.", "input": "adapter   documentation     gradient", "output": "adapter documentation gradient"}
+{"instruction": "Extract the email address from the text. If none, output NONE.", "input": "No email here, just plain text.", "output": "NONE"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0064\ncontext=Monitoring alert fired.", "output": "OPS"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0083\ncontext=Monitoring alert fired.", "output": "SEC"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0263\ncontext=Customer escalated the issue.", "output": "PAY"}
+{"instruction": "Return the number of vowels (a,e,i,o,u) in the text.", "input": "transformers", "output": "3"}
+{"instruction": "Extract the email address from the text. If none, output NONE.", "input": "Please reach me at contact_us@domain.net ASAP.", "output": "contact_us@domain.net"}
+{"instruction": "Sort the numbers in ascending order separated by spaces.", "input": "13 1 12 16 11", "output": "1 11 12 13 16"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0042\ncontext=Monitoring alert fired.", "output": "API"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0164\ncontext=New incident reported.", "output": "UI"}
+{"instruction": "Return the number of vowels (a,e,i,o,u) in the text.", "input": "evaluation", "output": "6"}
+{"instruction": "Normalize whitespace: collapse multiple spaces to one.", "input": "documentation      adapter  gradient", "output": "documentation adapter gradient"}
+{"instruction": "Convert the text to title case.", "input": "gradient documentation transformers", "output": "Gradient Documentation Transformers"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0111\ncontext=Customer escalated the issue.", "output": "AUTH"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0373\ncontext=Intermittent failure observed.", "output": "ML"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0057\ncontext=Monitoring alert fired.", "output": "NET"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0063\ncontext=New incident reported.", "output": "PAY"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0328\ncontext=Intermittent failure observed.", "output": "UI"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0057\ncontext=Regression after a deploy.", "output": "NET"}
+{"instruction": "Add the two integers.", "input": "a=-96, b=61", "output": "-35"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0124\ncontext=Customer escalated the issue.", "output": "API"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0001\ncontext=Intermittent failure observed.", "output": "DB"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0293\ncontext=Regression after a deploy.", "output": "API"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0343\ncontext=New incident reported.", "output": "NET"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0185\ncontext=New incident reported.", "output": "SEC"}
+{"instruction": "Extract the email address from the text. If none, output NONE.", "input": "Please reach me at first.last@school.edu ASAP.", "output": "first.last@school.edu"}
+{"instruction": "Add the two integers.", "input": "a=-1, b=20", "output": "19"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0199\ncontext=Monitoring alert fired.", "output": "UI"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0009\ncontext=Monitoring alert fired.", "output": "DB"}
+{"instruction": "Normalize whitespace: collapse multiple spaces to one.", "input": "quantization transformers   evaluation     accumulation", "output": "quantization transformers evaluation accumulation"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0330\ncontext=Customer escalated the issue.", "output": "OPS"}
+{"instruction": "Return the number of vowels (a,e,i,o,u) in the text.", "input": "gradient", "output": "3"}
+{"instruction": "Translate the word to Spanish.", "input": "house", "output": "casa"}
+{"instruction": "Compute the remainder of a divided by b.", "input": "a=415, b=5", "output": "0"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0398\ncontext=Regression after a deploy.", "output": "DATA"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0104\ncontext=New incident reported.", "output": "OPS"}
+{"instruction": "Normalize whitespace: collapse multiple spaces to one.", "input": "evaluation     adapter", "output": "evaluation adapter"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0279\ncontext=Regression after a deploy.", "output": "NET"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0386\ncontext=Customer escalated the issue.", "output": "AUTH"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0400\ncontext=New incident reported.", "output": "API"}
+{"instruction": "Return the number of vowels (a,e,i,o,u) in the text.", "input": "evaluation", "output": "6"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0189\ncontext=Regression after a deploy.", "output": "DB"}
+{"instruction": "Sort the numbers in ascending order separated by spaces.", "input": "12 10 5 15 15 11 16 8", "output": "5 8 10 11 12 15 15 16"}
+{"instruction": "Normalize whitespace: collapse multiple spaces to one.", "input": "transformers   tokenization fine-tuning adapter   gradient", "output": "transformers tokenization fine-tuning adapter gradient"}
+{"instruction": "Compute the remainder of a divided by b.", "input": "a=156, b=15", "output": "6"}
+{"instruction": "Add the two integers.", "input": "a=9, b=-58", "output": "-49"}
+{"instruction": "Reverse the given string.", "input": "evaluation", "output": "noitaulave"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0373\ncontext=Monitoring alert fired.", "output": "ML"}
+{"instruction": "Add the two integers.", "input": "a=11, b=-30", "output": "-19"}
+{"instruction": "Compute the remainder of a divided by b.", "input": "a=405, b=2", "output": "1"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0327\ncontext=Regression after a deploy.", "output": "DATA"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0384\ncontext=Customer escalated the issue.", "output": "API"}
+{"instruction": "Extract the email address from the text. If none, output NONE.", "input": "Please reach me at first.last@school.edu ASAP.", "output": "first.last@school.edu"}
+{"instruction": "Compute the remainder of a divided by b.", "input": "a=224, b=2", "output": "0"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0121\ncontext=Monitoring alert fired.", "output": "DB"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0291\ncontext=New incident reported.", "output": "AUTH"}
+{"instruction": "Add the two integers.", "input": "a=73, b=15", "output": "88"}
+{"instruction": "Extract the email address from the text. If none, output NONE.", "input": "Please reach me at jane.doe_77@example.com ASAP.", "output": "jane.doe_77@example.com"}
+{"instruction": "Add the two integers.", "input": "a=35, b=-7", "output": "28"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0333\ncontext=Monitoring alert fired.", "output": "DB"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0059\ncontext=New incident reported.", "output": "OPS"}
+{"instruction": "Convert the text to title case.", "input": "accumulation tokenization transformers", "output": "Accumulation Tokenization Transformers"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0134\ncontext=Regression after a deploy.", "output": "DB"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0314\ncontext=Monitoring alert fired.", "output": "OPS"}
+{"instruction": "Reverse the given string.", "input": "gradient", "output": "tneidarg"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0070\ncontext=New incident reported.", "output": "UI"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0366\ncontext=Regression after a deploy.", "output": "OPS"}
+{"instruction": "Translate the word to Spanish.", "input": "cat", "output": "gato"}
+{"instruction": "Compute the remainder of a divided by b.", "input": "a=363, b=3", "output": "0"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0149\ncontext=Monitoring alert fired.", "output": "AUTH"}
+{"instruction": "Return the number of vowels (a,e,i,o,u) in the text.", "input": "finetuning", "output": "4"}
+{"instruction": "Normalize whitespace: collapse multiple spaces to one.", "input": "transformers  quantization    fine-tuning", "output": "transformers quantization fine-tuning"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0284\ncontext=Intermittent failure observed.", "output": "ML"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0283\ncontext=Customer escalated the issue.", "output": "API"}
+{"instruction": "Add the two integers.", "input": "a=-78, b=-84", "output": "-162"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0368\ncontext=Regression after a deploy.", "output": "NET"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0394\ncontext=Regression after a deploy.", "output": "UI"}
+{"instruction": "Normalize whitespace: collapse multiple spaces to one.", "input": "fine-tuning      evaluation", "output": "fine-tuning evaluation"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0239\ncontext=Intermittent failure observed.", "output": "ML"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0400\ncontext=Intermittent failure observed.", "output": "API"}
+{"instruction": "Compute the remainder of a divided by b.", "input": "a=93, b=25", "output": "18"}
+{"instruction": "Classify the sentiment as positive or negative.", "input": "I really enjoyed this.", "output": "positive"}
+{"instruction": "Return the number of vowels (a,e,i,o,u) in the text.", "input": "accumulation", "output": "6"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0085\ncontext=Customer escalated the issue.", "output": "UI"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0364\ncontext=Customer escalated the issue.", "output": "DB"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0266\ncontext=Monitoring alert fired.", "output": "OPS"}
+{"instruction": "Return the number of vowels (a,e,i,o,u) in the text.", "input": "adapter", "output": "3"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0283\ncontext=Monitoring alert fired.", "output": "API"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0156\ncontext=Intermittent failure observed.", "output": "SEC"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0258\ncontext=Customer escalated the issue.", "output": "ML"}
+{"instruction": "Add the two integers.", "input": "a=48, b=-61", "output": "-13"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0320\ncontext=Intermittent failure observed.", "output": "DB"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0289\ncontext=New incident reported.", "output": "DATA"}
+{"instruction": "Normalize whitespace: collapse multiple spaces to one.", "input": "transformers      documentation", "output": "transformers documentation"}
+{"instruction": "Convert the text to title case.", "input": "quantization tokenization documentation", "output": "Quantization Tokenization Documentation"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0322\ncontext=Intermittent failure observed.", "output": "ML"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0155\ncontext=Regression after a deploy.", "output": "API"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0351\ncontext=Regression after a deploy.", "output": "DATA"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0038\ncontext=New incident reported.", "output": "PAY"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0213\ncontext=Regression after a deploy.", "output": "DATA"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0175\ncontext=Intermittent failure observed.", "output": "AUTH"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0368\ncontext=Monitoring alert fired.", "output": "NET"}
+{"instruction": "Convert the text to title case.", "input": "tokenization fine tuning evaluation", "output": "Tokenization Fine Tuning Evaluation"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0055\ncontext=Monitoring alert fired.", "output": "UI"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0063\ncontext=Monitoring alert fired.", "output": "PAY"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0073\ncontext=New incident reported.", "output": "API"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0197\ncontext=Intermittent failure observed.", "output": "UI"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0082\ncontext=Monitoring alert fired.", "output": "UI"}
+{"instruction": "Extract the email address from the text. If none, output NONE.", "input": "No email here, just plain text.", "output": "NONE"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0082\ncontext=Regression after a deploy.", "output": "UI"}
+{"instruction": "Translate the word to Spanish.", "input": "house", "output": "casa"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0158\ncontext=Regression after a deploy.", "output": "NET"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0202\ncontext=Intermittent failure observed.", "output": "NET"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0124\ncontext=Customer escalated the issue.", "output": "API"}
+{"instruction": "Add the two integers.", "input": "a=-88, b=-88", "output": "-176"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0306\ncontext=Regression after a deploy.", "output": "API"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0005\ncontext=New incident reported.", "output": "UI"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0136\ncontext=Monitoring alert fired.", "output": "PAY"}
+{"instruction": "Convert the text to title case.", "input": "documentation tokenization inference", "output": "Documentation Tokenization Inference"}
+{"instruction": "Add the two integers.", "input": "a=-51, b=-8", "output": "-59"}
+{"instruction": "Add the two integers.", "input": "a=-82, b=-2", "output": "-84"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0392\ncontext=Intermittent failure observed.", "output": "NET"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0320\ncontext=Intermittent failure observed.", "output": "DB"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0050\ncontext=Regression after a deploy.", "output": "DATA"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0174\ncontext=Intermittent failure observed.", "output": "DATA"}
+{"instruction": "Extract the email address from the text. If none, output NONE.", "input": "No email here, just plain text.", "output": "NONE"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0261\ncontext=Regression after a deploy.", "output": "NET"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0024\ncontext=New incident reported.", "output": "UI"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0171\ncontext=Regression after a deploy.", "output": "AUTH"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0077\ncontext=Intermittent failure observed.", "output": "AUTH"}
+{"instruction": "Sort the numbers in ascending order separated by spaces.", "input": "10 19 10 5 12 19", "output": "5 10 10 12 19 19"}
+{"instruction": "Convert the text to title case.", "input": "inference evaluation gradient", "output": "Inference Evaluation Gradient"}
+{"instruction": "Reverse the given string.", "input": "adapter", "output": "retpada"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0009\ncontext=Monitoring alert fired.", "output": "DB"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0057\ncontext=Regression after a deploy.", "output": "NET"}
+{"instruction": "Add the two integers.", "input": "a=85, b=76", "output": "161"}
+{"instruction": "Compute the remainder of a divided by b.", "input": "a=305, b=16", "output": "1"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0336\ncontext=Intermittent failure observed.", "output": "OPS"}
+{"instruction": "Add the two integers.", "input": "a=84, b=-87", "output": "-3"}
+{"instruction": "Add the two integers.", "input": "a=-57, b=34", "output": "-23"}
+{"instruction": "Compute the remainder of a divided by b.", "input": "a=317, b=25", "output": "17"}
+{"instruction": "Return the number of vowels (a,e,i,o,u) in the text.", "input": "finetuning", "output": "4"}
+{"instruction": "Normalize whitespace: collapse multiple spaces to one.", "input": "documentation transformers    quantization", "output": "documentation transformers quantization"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0078\ncontext=Regression after a deploy.", "output": "ML"}
+{"instruction": "Reverse the given string.", "input": "tokenization", "output": "noitazinekot"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0314\ncontext=Regression after a deploy.", "output": "OPS"}
+{"instruction": "Return the number of vowels (a,e,i,o,u) in the text.", "input": "documentation", "output": "6"}
+{"instruction": "Reverse the given string.", "input": "accumulation", "output": "noitalumucca"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0167\ncontext=Regression after a deploy.", "output": "DB"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0161\ncontext=Customer escalated the issue.", "output": "OPS"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0273\ncontext=Monitoring alert fired.", "output": "UI"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0347\ncontext=Monitoring alert fired.", "output": "AUTH"}
+{"instruction": "Add the two integers.", "input": "a=-51, b=-37", "output": "-88"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0153\ncontext=Customer escalated the issue.", "output": "DATA"}
+{"instruction": "Extract the email address from the text. If none, output NONE.", "input": "No email here, just plain text.", "output": "NONE"}
+{"instruction": "Convert the text to title case.", "input": "quantization gradient evaluation inference", "output": "Quantization Gradient Evaluation Inference"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0370\ncontext=Monitoring alert fired.", "output": "AUTH"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0294\ncontext=Intermittent failure observed.", "output": "DB"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0203\ncontext=Monitoring alert fired.", "output": "UI"}
+{"instruction": "Extract the email address from the text. If none, output NONE.", "input": "No email here, just plain text.", "output": "NONE"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0148\ncontext=New incident reported.", "output": "UI"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0227\ncontext=Monitoring alert fired.", "output": "PAY"}
+{"instruction": "Convert the text to title case.", "input": "quantization accumulation", "output": "Quantization Accumulation"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0288\ncontext=Monitoring alert fired.", "output": "NET"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0316\ncontext=Intermittent failure observed.", "output": "AUTH"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0026\ncontext=Intermittent failure observed.", "output": "API"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0120\ncontext=New incident reported.", "output": "API"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0170\ncontext=Regression after a deploy.", "output": "DATA"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0395\ncontext=Customer escalated the issue.", "output": "UI"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0282\ncontext=Customer escalated the issue.", "output": "NET"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0244\ncontext=Regression after a deploy.", "output": "ML"}
+{"instruction": "Compute the remainder of a divided by b.", "input": "a=387, b=10", "output": "7"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0331\ncontext=New incident reported.", "output": "AUTH"}
+{"instruction": "Sort the numbers in ascending order separated by spaces.", "input": "20 18 7 17 1", "output": "1 7 17 18 20"}
+{"instruction": "Sort the numbers in ascending order separated by spaces.", "input": "13 5 1 12 15 5", "output": "1 5 5 12 13 15"}
+{"instruction": "Extract the email address from the text. If none, output NONE.", "input": "No email here, just plain text.", "output": "NONE"}
+{"instruction": "Sort the numbers in ascending order separated by spaces.", "input": "0 9 18 19 3", "output": "0 3 9 18 19"}
+{"instruction": "Sort the numbers in ascending order separated by spaces.", "input": "9 14 20 17 16 15 4", "output": "4 9 14 15 16 17 20"}
+{"instruction": "Return the number of vowels (a,e,i,o,u) in the text.", "input": "gradient", "output": "3"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0058\ncontext=Monitoring alert fired.", "output": "UI"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0235\ncontext=Monitoring alert fired.", "output": "UI"}
+{"instruction": "Reverse the given string.", "input": "documentation", "output": "noitatnemucod"}
+{"instruction": "Convert the text to title case.", "input": "inference quantization fine tuning", "output": "Inference Quantization Fine Tuning"}
+{"instruction": "Add the two integers.", "input": "a=63, b=3", "output": "66"}
+{"instruction": "Normalize whitespace: collapse multiple spaces to one.", "input": "transformers  tokenization    inference   gradient", "output": "transformers tokenization inference gradient"}
+{"instruction": "Extract the email address from the text. If none, output NONE.", "input": "Please reach me at contact_us@domain.net ASAP.", "output": "contact_us@domain.net"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0386\ncontext=Monitoring alert fired.", "output": "AUTH"}
+{"instruction": "Extract the email address from the text. If none, output NONE.", "input": "Please reach me at first.last@school.edu ASAP.", "output": "first.last@school.edu"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0335\ncontext=Monitoring alert fired.", "output": "SEC"}
+{"instruction": "Reverse the given string.", "input": "documentation", "output": "noitatnemucod"}
+{"instruction": "Compute the remainder of a divided by b.", "input": "a=238, b=10", "output": "8"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0352\ncontext=Intermittent failure observed.", "output": "AUTH"}
+{"instruction": "Sort the numbers in ascending order separated by spaces.", "input": "3 20 9 11 19 7 7", "output": "3 7 7 9 11 19 20"}
+{"instruction": "Extract the email address from the text. If none, output NONE.", "input": "Please reach me at contact_us@domain.net ASAP.", "output": "contact_us@domain.net"}
+{"instruction": "Convert the text to title case.", "input": "evaluation tokenization gradient accumulation", "output": "Evaluation Tokenization Gradient Accumulation"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0341\ncontext=Customer escalated the issue.", "output": "API"}
+{"instruction": "Convert the text to title case.", "input": "inference transformers gradient adapter", "output": "Inference Transformers Gradient Adapter"}
+{"instruction": "Reverse the given string.", "input": "transformers", "output": "sremrofsnart"}
+{"instruction": "Sort the numbers in ascending order separated by spaces.", "input": "1 17 16 6 18", "output": "1 6 16 17 18"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0085\ncontext=Monitoring alert fired.", "output": "UI"}
+{"instruction": "Return the number of vowels (a,e,i,o,u) in the text.", "input": "gradient", "output": "3"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0106\ncontext=Intermittent failure observed.", "output": "PAY"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0262\ncontext=Regression after a deploy.", "output": "AUTH"}
+{"instruction": "Normalize whitespace: collapse multiple spaces to one.", "input": "fine-tuning accumulation     tokenization    quantization      adapter", "output": "fine-tuning accumulation tokenization quantization adapter"}
+{"instruction": "Normalize whitespace: collapse multiple spaces to one.", "input": "tokenization adapter", "output": "tokenization adapter"}
+{"instruction": "Convert the text to title case.", "input": "transformers documentation tokenization fine tuning", "output": "Transformers Documentation Tokenization Fine Tuning"}
+{"instruction": "Reverse the given string.", "input": "accumulation", "output": "noitalumucca"}
+{"instruction": "Translate the word to Spanish.", "input": "red", "output": "rojo"}
+{"instruction": "Translate the word to Spanish.", "input": "house", "output": "casa"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0210\ncontext=Customer escalated the issue.", "output": "OPS"}
+{"instruction": "Convert the text to title case.", "input": "tokenization evaluation inference quantization", "output": "Tokenization Evaluation Inference Quantization"}
+{"instruction": "Return the number of vowels (a,e,i,o,u) in the text.", "input": "tokenization", "output": "6"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0350\ncontext=Intermittent failure observed.", "output": "DB"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0179\ncontext=New incident reported.", "output": "PAY"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0276\ncontext=Regression after a deploy.", "output": "NET"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0373\ncontext=Customer escalated the issue.", "output": "ML"}
+{"instruction": "Return the number of vowels (a,e,i,o,u) in the text.", "input": "documentation", "output": "6"}
+{"instruction": "Classify the sentiment as positive or negative.", "input": "Exceeded my expectations.", "output": "positive"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0195\ncontext=Customer escalated the issue.", "output": "API"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0178\ncontext=Customer escalated the issue.", "output": "API"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0372\ncontext=New incident reported.", "output": "AUTH"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0339\ncontext=Regression after a deploy.", "output": "DATA"}
+{"instruction": "Add the two integers.", "input": "a=-96, b=-39", "output": "-135"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0052\ncontext=Intermittent failure observed.", "output": "API"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0307\ncontext=New incident reported.", "output": "API"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0023\ncontext=Regression after a deploy.", "output": "PAY"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0277\ncontext=Customer escalated the issue.", "output": "API"}
+{"instruction": "Convert the text to title case.", "input": "fine tuning accumulation", "output": "Fine Tuning Accumulation"}
+{"instruction": "Translate the word to Spanish.", "input": "black", "output": "negro"}
+{"instruction": "Normalize whitespace: collapse multiple spaces to one.", "input": "inference  evaluation      quantization     fine-tuning", "output": "inference evaluation quantization fine-tuning"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0154\ncontext=Monitoring alert fired.", "output": "NET"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0303\ncontext=Customer escalated the issue.", "output": "API"}
+{"instruction": "Compute the remainder of a divided by b.", "input": "a=218, b=18", "output": "2"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0177\ncontext=Regression after a deploy.", "output": "DATA"}
+{"instruction": "Normalize whitespace: collapse multiple spaces to one.", "input": "tokenization    inference  fine-tuning     gradient", "output": "tokenization inference fine-tuning gradient"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0116\ncontext=Monitoring alert fired.", "output": "DB"}
+{"instruction": "Return the number of vowels (a,e,i,o,u) in the text.", "input": "finetuning", "output": "4"}
+{"instruction": "Normalize whitespace: collapse multiple spaces to one.", "input": "accumulation    tokenization", "output": "accumulation tokenization"}
+{"instruction": "Add the two integers.", "input": "a=-66, b=-1", "output": "-67"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0105\ncontext=Monitoring alert fired.", "output": "API"}
+{"instruction": "Compute the remainder of a divided by b.", "input": "a=472, b=15", "output": "7"}
+{"instruction": "Return the number of vowels (a,e,i,o,u) in the text.", "input": "transformers", "output": "3"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0098\ncontext=New incident reported.", "output": "AUTH"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0345\ncontext=Intermittent failure observed.", "output": "OPS"}
+{"instruction": "Add the two integers.", "input": "a=-82, b=-52", "output": "-134"}
+{"instruction": "Normalize whitespace: collapse multiple spaces to one.", "input": "gradient   quantization evaluation", "output": "gradient quantization evaluation"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0098\ncontext=New incident reported.", "output": "AUTH"}
+{"instruction": "Convert the text to title case.", "input": "quantization inference tokenization", "output": "Quantization Inference Tokenization"}
+{"instruction": "Sort the numbers in ascending order separated by spaces.", "input": "9 12 14 17 20 11 9", "output": "9 9 11 12 14 17 20"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0263\ncontext=Regression after a deploy.", "output": "PAY"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0370\ncontext=Regression after a deploy.", "output": "AUTH"}
+{"instruction": "Convert the text to title case.", "input": "quantization evaluation accumulation", "output": "Quantization Evaluation Accumulation"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0289\ncontext=Customer escalated the issue.", "output": "DATA"}
+{"instruction": "Convert the text to title case.", "input": "adapter accumulation", "output": "Adapter Accumulation"}
+{"instruction": "Extract the email address from the text. If none, output NONE.", "input": "Please reach me at contact_us@domain.net ASAP.", "output": "contact_us@domain.net"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0101\ncontext=Monitoring alert fired.", "output": "UI"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0292\ncontext=Customer escalated the issue.", "output": "DB"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0336\ncontext=Monitoring alert fired.", "output": "OPS"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0251\ncontext=Regression after a deploy.", "output": "DATA"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0376\ncontext=Monitoring alert fired.", "output": "DATA"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0369\ncontext=Intermittent failure observed.", "output": "SEC"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0278\ncontext=New incident reported.", "output": "DATA"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0039\ncontext=New incident reported.", "output": "DB"}
+{"instruction": "Convert the text to title case.", "input": "fine tuning quantization transformers", "output": "Fine Tuning Quantization Transformers"}
+{"instruction": "Reverse the given string.", "input": "documentation", "output": "noitatnemucod"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0234\ncontext=Monitoring alert fired.", "output": "DB"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0327\ncontext=Intermittent failure observed.", "output": "DATA"}
+{"instruction": "Sort the numbers in ascending order separated by spaces.", "input": "0 0 17 17 13 0 0 16", "output": "0 0 0 0 13 16 17 17"}
+{"instruction": "Reverse the given string.", "input": "accumulation", "output": "noitalumucca"}
+{"instruction": "Classify the sentiment as positive or negative.", "input": "I would buy this again.", "output": "positive"}
+{"instruction": "Normalize whitespace: collapse multiple spaces to one.", "input": "transformers  inference  fine-tuning", "output": "transformers inference fine-tuning"}
+{"instruction": "Add the two integers.", "input": "a=-36, b=-10", "output": "-46"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0204\ncontext=New incident reported.", "output": "DB"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0208\ncontext=Regression after a deploy.", "output": "DATA"}
+{"instruction": "Add the two integers.", "input": "a=78, b=-43", "output": "35"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0042\ncontext=New incident reported.", "output": "API"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0195\ncontext=Regression after a deploy.", "output": "API"}
+{"instruction": "Add the two integers.", "input": "a=-86, b=63", "output": "-23"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0088\ncontext=New incident reported.", "output": "PAY"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0223\ncontext=Monitoring alert fired.", "output": "DB"}
+{"instruction": "Add the two integers.", "input": "a=-76, b=35", "output": "-41"}
+{"instruction": "Sort the numbers in ascending order separated by spaces.", "input": "6 18 15 8 1 2", "output": "1 2 6 8 15 18"}
+{"instruction": "Reverse the given string.", "input": "adapter", "output": "retpada"}
+{"instruction": "Sort the numbers in ascending order separated by spaces.", "input": "5 10 0 6 18", "output": "0 5 6 10 18"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0365\ncontext=Regression after a deploy.", "output": "PAY"}
+{"instruction": "Sort the numbers in ascending order separated by spaces.", "input": "5 18 7 18 12 17 10", "output": "5 7 10 12 17 18 18"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0379\ncontext=Customer escalated the issue.", "output": "DB"}
+{"instruction": "Normalize whitespace: collapse multiple spaces to one.", "input": "accumulation evaluation", "output": "accumulation evaluation"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0119\ncontext=New incident reported.", "output": "PAY"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0394\ncontext=Intermittent failure observed.", "output": "UI"}
+{"instruction": "Extract the email address from the text. If none, output NONE.", "input": "Please reach me at alex99@test.co ASAP.", "output": "alex99@test.co"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0140\ncontext=Regression after a deploy.", "output": "OPS"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0183\ncontext=Intermittent failure observed.", "output": "OPS"}
+{"instruction": "Extract the email address from the text. If none, output NONE.", "input": "Please reach me at first.last@school.edu ASAP.", "output": "first.last@school.edu"}
+{"instruction": "Compute the remainder of a divided by b.", "input": "a=43, b=25", "output": "18"}
+{"instruction": "Add the two integers.", "input": "a=-37, b=82", "output": "45"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0138\ncontext=Customer escalated the issue.", "output": "ML"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0325\ncontext=Customer escalated the issue.", "output": "DB"}
+{"instruction": "Convert the text to title case.", "input": "evaluation transformers accumulation", "output": "Evaluation Transformers Accumulation"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0158\ncontext=Regression after a deploy.", "output": "NET"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0139\ncontext=New incident reported.", "output": "NET"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0096\ncontext=Regression after a deploy.", "output": "PAY"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0285\ncontext=Intermittent failure observed.", "output": "DATA"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0014\ncontext=New incident reported.", "output": "DB"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0048\ncontext=Intermittent failure observed.", "output": "PAY"}
+{"instruction": "Add the two integers.", "input": "a=-17, b=-2", "output": "-19"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0212\ncontext=Regression after a deploy.", "output": "UI"}
+{"instruction": "Convert the text to title case.", "input": "accumulation quantization fine tuning evaluation", "output": "Accumulation Quantization Fine Tuning Evaluation"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0072\ncontext=Monitoring alert fired.", "output": "DB"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0253\ncontext=Customer escalated the issue.", "output": "DB"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0223\ncontext=Monitoring alert fired.", "output": "DB"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0248\ncontext=New incident reported.", "output": "DATA"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0127\ncontext=Regression after a deploy.", "output": "OPS"}
+{"instruction": "Add the two integers.", "input": "a=-50, b=17", "output": "-33"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0156\ncontext=New incident reported.", "output": "SEC"}
+{"instruction": "Extract the email address from the text. If none, output NONE.", "input": "Please reach me at first.last@school.edu ASAP.", "output": "first.last@school.edu"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0169\ncontext=Regression after a deploy.", "output": "DB"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0334\ncontext=Intermittent failure observed.", "output": "UI"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0165\ncontext=Intermittent failure observed.", "output": "API"}
+{"instruction": "Extract the email address from the text. If none, output NONE.", "input": "Please reach me at alex99@test.co ASAP.", "output": "alex99@test.co"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0204\ncontext=Monitoring alert fired.", "output": "DB"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0356\ncontext=Regression after a deploy.", "output": "UI"}
+{"instruction": "Classify the sentiment as positive or negative.", "input": "It broke after one day.", "output": "negative"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0202\ncontext=Monitoring alert fired.", "output": "NET"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0289\ncontext=Customer escalated the issue.", "output": "DATA"}
+{"instruction": "Add the two integers.", "input": "a=39, b=-54", "output": "-15"}
+{"instruction": "Reverse the given string.", "input": "accumulation", "output": "noitalumucca"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0373\ncontext=Regression after a deploy.", "output": "ML"}
+{"instruction": "Extract the email address from the text. If none, output NONE.", "input": "Please reach me at alex99@test.co ASAP.", "output": "alex99@test.co"}
+{"instruction": "Return the number of vowels (a,e,i,o,u) in the text.", "input": "transformers", "output": "3"}
+{"instruction": "Normalize whitespace: collapse multiple spaces to one.", "input": "gradient      fine-tuning  adapter      transformers    accumulation", "output": "gradient fine-tuning adapter transformers accumulation"}
+{"instruction": "Normalize whitespace: collapse multiple spaces to one.", "input": "gradient     inference", "output": "gradient inference"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0260\ncontext=Regression after a deploy.", "output": "PAY"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0185\ncontext=Intermittent failure observed.", "output": "SEC"}
+{"instruction": "Add the two integers.", "input": "a=-79, b=-73", "output": "-152"}
+{"instruction": "Convert the text to title case.", "input": "evaluation fine tuning documentation adapter", "output": "Evaluation Fine Tuning Documentation Adapter"}
+{"instruction": "Translate the word to Spanish.", "input": "dog", "output": "perro"}
+{"instruction": "Classify the sentiment as positive or negative.", "input": "I would buy this again.", "output": "positive"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0051\ncontext=Monitoring alert fired.", "output": "OPS"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0383\ncontext=Intermittent failure observed.", "output": "SEC"}
+{"instruction": "Add the two integers.", "input": "a=76, b=47", "output": "123"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0192\ncontext=Regression after a deploy.", "output": "DB"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0348\ncontext=Intermittent failure observed.", "output": "OPS"}
+{"instruction": "Reverse the given string.", "input": "fine-tuning", "output": "gninut-enif"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0013\ncontext=Regression after a deploy.", "output": "NET"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0213\ncontext=New incident reported.", "output": "DATA"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0374\ncontext=Customer escalated the issue.", "output": "DATA"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0176\ncontext=Regression after a deploy.", "output": "OPS"}
+{"instruction": "Normalize whitespace: collapse multiple spaces to one.", "input": "evaluation      gradient    transformers   quantization inference", "output": "evaluation gradient transformers quantization inference"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0364\ncontext=New incident reported.", "output": "DB"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0176\ncontext=New incident reported.", "output": "OPS"}
+{"instruction": "Compute the remainder of a divided by b.", "input": "a=84, b=30", "output": "24"}
+{"instruction": "Translate the word to Spanish.", "input": "black", "output": "negro"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0283\ncontext=Customer escalated the issue.", "output": "API"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0219\ncontext=Regression after a deploy.", "output": "ML"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0208\ncontext=Customer escalated the issue.", "output": "DATA"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0337\ncontext=Regression after a deploy.", "output": "AUTH"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0378\ncontext=Intermittent failure observed.", "output": "DB"}
+{"instruction": "Sort the numbers in ascending order separated by spaces.", "input": "18 13 12 0 6 6 8 2", "output": "0 2 6 6 8 12 13 18"}
+{"instruction": "Add the two integers.", "input": "a=37, b=-53", "output": "-16"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0101\ncontext=Regression after a deploy.", "output": "UI"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0344\ncontext=Regression after a deploy.", "output": "DATA"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0328\ncontext=Monitoring alert fired.", "output": "UI"}
+{"instruction": "Add the two integers.", "input": "a=56, b=0", "output": "56"}
+{"instruction": "Add the two integers.", "input": "a=-11, b=-10", "output": "-21"}
+{"instruction": "Return the number of vowels (a,e,i,o,u) in the text.", "input": "inference", "output": "4"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0345\ncontext=Monitoring alert fired.", "output": "OPS"}
+{"instruction": "Sort the numbers in ascending order separated by spaces.", "input": "4 10 3 7 9", "output": "3 4 7 9 10"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0192\ncontext=Customer escalated the issue.", "output": "DB"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0215\ncontext=Intermittent failure observed.", "output": "API"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0197\ncontext=Regression after a deploy.", "output": "UI"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0326\ncontext=Intermittent failure observed.", "output": "DB"}
+{"instruction": "Reverse the given string.", "input": "fine-tuning", "output": "gninut-enif"}
+{"instruction": "Add the two integers.", "input": "a=25, b=-27", "output": "-2"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0162\ncontext=Regression after a deploy.", "output": "UI"}
+{"instruction": "Add the two integers.", "input": "a=-9, b=-98", "output": "-107"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0100\ncontext=Regression after a deploy.", "output": "AUTH"}
+{"instruction": "Classify the sentiment as positive or negative.", "input": "Not as described.", "output": "negative"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0252\ncontext=Regression after a deploy.", "output": "NET"}
+{"instruction": "Reverse the given string.", "input": "gradient", "output": "tneidarg"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0043\ncontext=Intermittent failure observed.", "output": "OPS"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0390\ncontext=Customer escalated the issue.", "output": "OPS"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0141\ncontext=Customer escalated the issue.", "output": "DATA"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0087\ncontext=Regression after a deploy.", "output": "SEC"}
+{"instruction": "Add the two integers.", "input": "a=97, b=96", "output": "193"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0262\ncontext=New incident reported.", "output": "AUTH"}
+{"instruction": "Add the two integers.", "input": "a=-32, b=98", "output": "66"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0188\ncontext=Intermittent failure observed.", "output": "ML"}
+{"instruction": "Normalize whitespace: collapse multiple spaces to one.", "input": "gradient  accumulation", "output": "gradient accumulation"}
+{"instruction": "Translate the word to Spanish.", "input": "red", "output": "rojo"}
+{"instruction": "Convert the text to title case.", "input": "quantization adapter documentation inference", "output": "Quantization Adapter Documentation Inference"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0045\ncontext=Regression after a deploy.", "output": "ML"}
+{"instruction": "Return the number of vowels (a,e,i,o,u) in the text.", "input": "transformers", "output": "3"}
+{"instruction": "Convert the text to title case.", "input": "quantization evaluation", "output": "Quantization Evaluation"}
+{"instruction": "Return the number of vowels (a,e,i,o,u) in the text.", "input": "inference", "output": "4"}
+{"instruction": "Compute the remainder of a divided by b.", "input": "a=84, b=20", "output": "4"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0106\ncontext=Customer escalated the issue.", "output": "PAY"}
+{"instruction": "Normalize whitespace: collapse multiple spaces to one.", "input": "accumulation      adapter   fine-tuning   gradient", "output": "accumulation adapter fine-tuning gradient"}
+{"instruction": "Add the two integers.", "input": "a=31, b=73", "output": "104"}
+{"instruction": "Normalize whitespace: collapse multiple spaces to one.", "input": "tokenization      documentation  adapter", "output": "tokenization documentation adapter"}
+{"instruction": "Reverse the given string.", "input": "fine-tuning", "output": "gninut-enif"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0365\ncontext=Monitoring alert fired.", "output": "PAY"}
+{"instruction": "Normalize whitespace: collapse multiple spaces to one.", "input": "gradient    fine-tuning    adapter evaluation      quantization", "output": "gradient fine-tuning adapter evaluation quantization"}
+{"instruction": "Normalize whitespace: collapse multiple spaces to one.", "input": "tokenization      accumulation", "output": "tokenization accumulation"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0189\ncontext=Regression after a deploy.", "output": "DB"}
+{"instruction": "Extract the email address from the text. If none, output NONE.", "input": "Please reach me at jane.doe_77@example.com ASAP.", "output": "jane.doe_77@example.com"}
+{"instruction": "Return the number of vowels (a,e,i,o,u) in the text.", "input": "transformers", "output": "3"}
+{"instruction": "Convert the text to title case.", "input": "evaluation transformers tokenization", "output": "Evaluation Transformers Tokenization"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0220\ncontext=Customer escalated the issue.", "output": "PAY"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0166\ncontext=Monitoring alert fired.", "output": "DB"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0296\ncontext=Customer escalated the issue.", "output": "PAY"}
+{"instruction": "Add the two integers.", "input": "a=24, b=-13", "output": "11"}
+{"instruction": "Sort the numbers in ascending order separated by spaces.", "input": "1 3 20 14 0", "output": "0 1 3 14 20"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0081\ncontext=Regression after a deploy.", "output": "DATA"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0220\ncontext=Customer escalated the issue.", "output": "PAY"}
+{"instruction": "Translate the word to Spanish.", "input": "green", "output": "verde"}
+{"instruction": "Sort the numbers in ascending order separated by spaces.", "input": "5 8 2 20 11 8 2", "output": "2 2 5 8 8 11 20"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0333\ncontext=Customer escalated the issue.", "output": "DB"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0321\ncontext=Monitoring alert fired.", "output": "NET"}
+{"instruction": "Reverse the given string.", "input": "quantization", "output": "noitazitnauq"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0047\ncontext=New incident reported.", "output": "DB"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0245\ncontext=New incident reported.", "output": "UI"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0116\ncontext=Intermittent failure observed.", "output": "DB"}
+{"instruction": "Compute the remainder of a divided by b.", "input": "a=4, b=1", "output": "0"}
+{"instruction": "Reverse the given string.", "input": "transformers", "output": "sremrofsnart"}
+{"instruction": "Translate the word to Spanish.", "input": "dog", "output": "perro"}
+{"instruction": "Reverse the given string.", "input": "gradient", "output": "tneidarg"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0197\ncontext=New incident reported.", "output": "UI"}
+{"instruction": "Convert the text to title case.", "input": "transformers evaluation", "output": "Transformers Evaluation"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0154\ncontext=Customer escalated the issue.", "output": "NET"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0386\ncontext=Customer escalated the issue.", "output": "AUTH"}
+{"instruction": "Compute the remainder of a divided by b.", "input": "a=346, b=5", "output": "1"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0289\ncontext=New incident reported.", "output": "DATA"}
+{"instruction": "Add the two integers.", "input": "a=-58, b=12", "output": "-46"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0110\ncontext=Customer escalated the issue.", "output": "UI"}
+{"instruction": "Sort the numbers in ascending order separated by spaces.", "input": "6 2 3 4 3 18 12 11", "output": "2 3 3 4 6 11 12 18"}
+{"instruction": "Classify the sentiment as positive or negative.", "input": "This works perfectly!", "output": "positive"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0331\ncontext=New incident reported.", "output": "AUTH"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0308\ncontext=Intermittent failure observed.", "output": "DATA"}
+{"instruction": "Reverse the given string.", "input": "adapter", "output": "retpada"}
+{"instruction": "Convert the text to title case.", "input": "documentation adapter quantization accumulation", "output": "Documentation Adapter Quantization Accumulation"}
+{"instruction": "Add the two integers.", "input": "a=-52, b=91", "output": "39"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0331\ncontext=New incident reported.", "output": "AUTH"}
+{"instruction": "Normalize whitespace: collapse multiple spaces to one.", "input": "gradient  tokenization    transformers", "output": "gradient tokenization transformers"}
+{"instruction": "Compute the remainder of a divided by b.", "input": "a=36, b=17", "output": "2"}
+{"instruction": "Sort the numbers in ascending order separated by spaces.", "input": "11 10 4 12 18", "output": "4 10 11 12 18"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0280\ncontext=Customer escalated the issue.", "output": "SEC"}
+{"instruction": "Convert the text to title case.", "input": "documentation transformers", "output": "Documentation Transformers"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0111\ncontext=New incident reported.", "output": "AUTH"}
+{"instruction": "Sort the numbers in ascending order separated by spaces.", "input": "16 9 20 16 13 13 12 2", "output": "2 9 12 13 13 16 16 20"}
+{"instruction": "Compute the remainder of a divided by b.", "input": "a=275, b=20", "output": "15"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0043\ncontext=Monitoring alert fired.", "output": "OPS"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0105\ncontext=Customer escalated the issue.", "output": "API"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0201\ncontext=Intermittent failure observed.", "output": "DB"}
+{"instruction": "Compute the remainder of a divided by b.", "input": "a=427, b=21", "output": "7"}
+{"instruction": "Reverse the given string.", "input": "transformers", "output": "sremrofsnart"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0224\ncontext=Customer escalated the issue.", "output": "PAY"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0045\ncontext=Regression after a deploy.", "output": "ML"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0314\ncontext=Intermittent failure observed.", "output": "OPS"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0342\ncontext=Customer escalated the issue.", "output": "DATA"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0363\ncontext=Customer escalated the issue.", "output": "NET"}
+{"instruction": "Reverse the given string.", "input": "fine-tuning", "output": "gninut-enif"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0178\ncontext=Intermittent failure observed.", "output": "API"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0370\ncontext=Monitoring alert fired.", "output": "AUTH"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0065\ncontext=Monitoring alert fired.", "output": "ML"}
+{"instruction": "Convert the text to title case.", "input": "documentation evaluation", "output": "Documentation Evaluation"}
+{"instruction": "Normalize whitespace: collapse multiple spaces to one.", "input": "accumulation     transformers      adapter evaluation", "output": "accumulation transformers adapter evaluation"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0262\ncontext=Monitoring alert fired.", "output": "AUTH"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0291\ncontext=Customer escalated the issue.", "output": "AUTH"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0131\ncontext=New incident reported.", "output": "DATA"}
+{"instruction": "Sort the numbers in ascending order separated by spaces.", "input": "7 16 0 1 0", "output": "0 0 1 7 16"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0242\ncontext=Monitoring alert fired.", "output": "AUTH"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0077\ncontext=Customer escalated the issue.", "output": "AUTH"}
+{"instruction": "Extract the email address from the text. If none, output NONE.", "input": "No email here, just plain text.", "output": "NONE"}
+{"instruction": "Add the two integers.", "input": "a=82, b=89", "output": "171"}
+{"instruction": "Compute the remainder of a divided by b.", "input": "a=114, b=11", "output": "4"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0369\ncontext=Monitoring alert fired.", "output": "SEC"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0040\ncontext=Intermittent failure observed.", "output": "SEC"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0258\ncontext=New incident reported.", "output": "ML"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0265\ncontext=New incident reported.", "output": "PAY"}
+{"instruction": "Extract the email address from the text. If none, output NONE.", "input": "Please reach me at contact_us@domain.net ASAP.", "output": "contact_us@domain.net"}
+{"instruction": "Return the number of vowels (a,e,i,o,u) in the text.", "input": "adapter", "output": "3"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0284\ncontext=Regression after a deploy.", "output": "ML"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0103\ncontext=Monitoring alert fired.", "output": "DATA"}
+{"instruction": "Add the two integers.", "input": "a=-23, b=89", "output": "66"}
+{"instruction": "Compute the remainder of a divided by b.", "input": "a=237, b=12", "output": "9"}
+{"instruction": "Add the two integers.", "input": "a=26, b=97", "output": "123"}
+{"instruction": "Convert the text to title case.", "input": "accumulation quantization fine tuning documentation", "output": "Accumulation Quantization Fine Tuning Documentation"}
+{"instruction": "Extract the email address from the text. If none, output NONE.", "input": "Please reach me at first.last@school.edu ASAP.", "output": "first.last@school.edu"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0356\ncontext=New incident reported.", "output": "UI"}
+{"instruction": "Extract the email address from the text. If none, output NONE.", "input": "Please reach me at contact_us@domain.net ASAP.", "output": "contact_us@domain.net"}
+{"instruction": "Return the number of vowels (a,e,i,o,u) in the text.", "input": "adapter", "output": "3"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0272\ncontext=Customer escalated the issue.", "output": "AUTH"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0031\ncontext=Customer escalated the issue.", "output": "SEC"}
+{"instruction": "Reverse the given string.", "input": "transformers", "output": "sremrofsnart"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0119\ncontext=Intermittent failure observed.", "output": "PAY"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0191\ncontext=Regression after a deploy.", "output": "UI"}
+{"instruction": "Classify the sentiment as positive or negative.", "input": "I really enjoyed this.", "output": "positive"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0327\ncontext=Regression after a deploy.", "output": "DATA"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0291\ncontext=New incident reported.", "output": "AUTH"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0067\ncontext=Customer escalated the issue.", "output": "AUTH"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0162\ncontext=Regression after a deploy.", "output": "UI"}
+{"instruction": "Reverse the given string.", "input": "evaluation", "output": "noitaulave"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0140\ncontext=Customer escalated the issue.", "output": "OPS"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0104\ncontext=Customer escalated the issue.", "output": "OPS"}
+{"instruction": "Convert the text to title case.", "input": "transformers fine tuning inference gradient", "output": "Transformers Fine Tuning Inference Gradient"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0161\ncontext=Regression after a deploy.", "output": "OPS"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0184\ncontext=Customer escalated the issue.", "output": "PAY"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0238\ncontext=Monitoring alert fired.", "output": "DATA"}
+{"instruction": "Return the number of vowels (a,e,i,o,u) in the text.", "input": "transformers", "output": "3"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0352\ncontext=Monitoring alert fired.", "output": "AUTH"}
+{"instruction": "Normalize whitespace: collapse multiple spaces to one.", "input": "quantization  evaluation", "output": "quantization evaluation"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0128\ncontext=Monitoring alert fired.", "output": "DATA"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0026\ncontext=Monitoring alert fired.", "output": "API"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0090\ncontext=New incident reported.", "output": "DB"}
+{"instruction": "Extract the email address from the text. If none, output NONE.", "input": "No email here, just plain text.", "output": "NONE"}
+{"instruction": "Add the two integers.", "input": "a=40, b=-37", "output": "3"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0053\ncontext=Customer escalated the issue.", "output": "SEC"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0032\ncontext=Customer escalated the issue.", "output": "OPS"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0206\ncontext=Monitoring alert fired.", "output": "SEC"}
+{"instruction": "Reverse the given string.", "input": "transformers", "output": "sremrofsnart"}
+{"instruction": "Add the two integers.", "input": "a=-34, b=-81", "output": "-115"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0034\ncontext=Customer escalated the issue.", "output": "UI"}
+{"instruction": "Sort the numbers in ascending order separated by spaces.", "input": "4 2 10 3 1 14 1 5", "output": "1 1 2 3 4 5 10 14"}
+{"instruction": "Sort the numbers in ascending order separated by spaces.", "input": "12 15 0 12 13 5 11 6", "output": "0 5 6 11 12 12 13 15"}
+{"instruction": "Sort the numbers in ascending order separated by spaces.", "input": "8 14 4 1 19 19 19", "output": "1 4 8 14 19 19 19"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0152\ncontext=Regression after a deploy.", "output": "DATA"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0282\ncontext=Regression after a deploy.", "output": "NET"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0144\ncontext=Regression after a deploy.", "output": "DB"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0103\ncontext=Intermittent failure observed.", "output": "DATA"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0279\ncontext=New incident reported.", "output": "NET"}
+{"instruction": "Translate the word to Spanish.", "input": "cat", "output": "gato"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0249\ncontext=Monitoring alert fired.", "output": "DB"}
+{"instruction": "Sort the numbers in ascending order separated by spaces.", "input": "12 8 5 0 10 19 7", "output": "0 5 7 8 10 12 19"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0399\ncontext=Monitoring alert fired.", "output": "PAY"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0242\ncontext=Intermittent failure observed.", "output": "AUTH"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0300\ncontext=Customer escalated the issue.", "output": "API"}
+{"instruction": "Classify the sentiment as positive or negative.", "input": "This works perfectly!", "output": "positive"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0378\ncontext=New incident reported.", "output": "DB"}
+{"instruction": "Convert the text to title case.", "input": "inference tokenization", "output": "Inference Tokenization"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0089\ncontext=Customer escalated the issue.", "output": "OPS"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0163\ncontext=Monitoring alert fired.", "output": "NET"}
+{"instruction": "Sort the numbers in ascending order separated by spaces.", "input": "11 18 18 4 18", "output": "4 11 18 18 18"}
+{"instruction": "Extract the email address from the text. If none, output NONE.", "input": "No email here, just plain text.", "output": "NONE"}
+{"instruction": "Normalize whitespace: collapse multiple spaces to one.", "input": "accumulation adapter fine-tuning  quantization     documentation", "output": "accumulation adapter fine-tuning quantization documentation"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0270\ncontext=Regression after a deploy.", "output": "DATA"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0315\ncontext=Customer escalated the issue.", "output": "PAY"}
+{"instruction": "Normalize whitespace: collapse multiple spaces to one.", "input": "fine-tuning  evaluation     documentation      gradient", "output": "fine-tuning evaluation documentation gradient"}
+{"instruction": "Sort the numbers in ascending order separated by spaces.", "input": "16 11 2 11 12", "output": "2 11 11 12 16"}
+{"instruction": "Add the two integers.", "input": "a=-14, b=-23", "output": "-37"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0081\ncontext=Regression after a deploy.", "output": "DATA"}
+{"instruction": "Normalize whitespace: collapse multiple spaces to one.", "input": "evaluation     fine-tuning  inference    transformers   gradient", "output": "evaluation fine-tuning inference transformers gradient"}
+{"instruction": "Convert the text to title case.", "input": "fine tuning inference documentation", "output": "Fine Tuning Inference Documentation"}
+{"instruction": "Extract the email address from the text. If none, output NONE.", "input": "No email here, just plain text.", "output": "NONE"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0395\ncontext=Intermittent failure observed.", "output": "UI"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0309\ncontext=Monitoring alert fired.", "output": "SEC"}
+{"instruction": "Sort the numbers in ascending order separated by spaces.", "input": "20 18 3 15 4 10", "output": "3 4 10 15 18 20"}
+{"instruction": "Convert the text to title case.", "input": "evaluation inference", "output": "Evaluation Inference"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0046\ncontext=Monitoring alert fired.", "output": "DATA"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0136\ncontext=Customer escalated the issue.", "output": "PAY"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0035\ncontext=Monitoring alert fired.", "output": "SEC"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0056\ncontext=New incident reported.", "output": "DB"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0225\ncontext=Regression after a deploy.", "output": "SEC"}
+{"instruction": "Classify the sentiment as positive or negative.", "input": "Not as described.", "output": "negative"}
+{"instruction": "Sort the numbers in ascending order separated by spaces.", "input": "17 12 3 15 18 20 7", "output": "3 7 12 15 17 18 20"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0038\ncontext=New incident reported.", "output": "PAY"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0164\ncontext=Monitoring alert fired.", "output": "UI"}
+{"instruction": "Extract the email address from the text. If none, output NONE.", "input": "Please reach me at support@mycompany.org ASAP.", "output": "support@mycompany.org"}
+{"instruction": "Sort the numbers in ascending order separated by spaces.", "input": "2 17 2 10 19 19", "output": "2 2 10 17 19 19"}
+{"instruction": "Sort the numbers in ascending order separated by spaces.", "input": "13 20 5 19 13", "output": "5 13 13 19 20"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0052\ncontext=Monitoring alert fired.", "output": "API"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0098\ncontext=Regression after a deploy.", "output": "AUTH"}
+{"instruction": "Reverse the given string.", "input": "accumulation", "output": "noitalumucca"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0145\ncontext=Monitoring alert fired.", "output": "OPS"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0026\ncontext=Regression after a deploy.", "output": "API"}
+{"instruction": "Add the two integers.", "input": "a=25, b=-61", "output": "-36"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0002\ncontext=Regression after a deploy.", "output": "NET"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0339\ncontext=Intermittent failure observed.", "output": "DATA"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0050\ncontext=New incident reported.", "output": "DATA"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0327\ncontext=Monitoring alert fired.", "output": "DATA"}
+{"instruction": "Classify the sentiment as positive or negative.", "input": "I really enjoyed this.", "output": "positive"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0204\ncontext=Regression after a deploy.", "output": "DB"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0339\ncontext=Monitoring alert fired.", "output": "DATA"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0279\ncontext=Regression after a deploy.", "output": "NET"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0196\ncontext=Monitoring alert fired.", "output": "DATA"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0023\ncontext=Monitoring alert fired.", "output": "PAY"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0135\ncontext=Customer escalated the issue.", "output": "OPS"}
+{"instruction": "Return the number of vowels (a,e,i,o,u) in the text.", "input": "inference", "output": "4"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0386\ncontext=New incident reported.", "output": "AUTH"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0177\ncontext=Intermittent failure observed.", "output": "DATA"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0388\ncontext=Intermittent failure observed.", "output": "AUTH"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0032\ncontext=Regression after a deploy.", "output": "OPS"}
+{"instruction": "Normalize whitespace: collapse multiple spaces to one.", "input": "accumulation gradient    quantization      inference fine-tuning", "output": "accumulation gradient quantization inference fine-tuning"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0265\ncontext=Intermittent failure observed.", "output": "PAY"}
+{"instruction": "Compute the remainder of a divided by b.", "input": "a=317, b=5", "output": "2"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0388\ncontext=Regression after a deploy.", "output": "AUTH"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0086\ncontext=Customer escalated the issue.", "output": "NET"}
+{"instruction": "Normalize whitespace: collapse multiple spaces to one.", "input": "documentation      tokenization    transformers", "output": "documentation tokenization transformers"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0322\ncontext=Customer escalated the issue.", "output": "ML"}
+{"instruction": "Return the number of vowels (a,e,i,o,u) in the text.", "input": "adapter", "output": "3"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0373\ncontext=New incident reported.", "output": "ML"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0285\ncontext=Regression after a deploy.", "output": "DATA"}
+{"instruction": "Add the two integers.", "input": "a=-30, b=33", "output": "3"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0007\ncontext=Intermittent failure observed.", "output": "DB"}
+{"instruction": "Add the two integers.", "input": "a=100, b=7", "output": "107"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0077\ncontext=Customer escalated the issue.", "output": "AUTH"}
+{"instruction": "Add the two integers.", "input": "a=49, b=94", "output": "143"}
+{"instruction": "Classify the sentiment as positive or negative.", "input": "I really enjoyed this.", "output": "positive"}
+{"instruction": "Add the two integers.", "input": "a=-75, b=-27", "output": "-102"}
+{"instruction": "Return the number of vowels (a,e,i,o,u) in the text.", "input": "evaluation", "output": "6"}
+{"instruction": "Return the number of vowels (a,e,i,o,u) in the text.", "input": "adapter", "output": "3"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0249\ncontext=Intermittent failure observed.", "output": "DB"}
+{"instruction": "Add the two integers.", "input": "a=-91, b=-56", "output": "-147"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0074\ncontext=Intermittent failure observed.", "output": "AUTH"}
+{"instruction": "Add the two integers.", "input": "a=77, b=2", "output": "79"}
+{"instruction": "Given the ticket_code, output the incident category tag exactly as one of: NET, DB, AUTH, UI, OPS, SEC, PAY, ML, DATA, API. Output ONLY the tag.", "input": "ticket_code=TK-0170\ncontext=Customer escalated the issue.", "output": "DATA"}

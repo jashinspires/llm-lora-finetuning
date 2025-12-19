@@ -1,0 +1,14 @@
+{
+  "num_total": 1000,
+  "num_train": 800,
+  "num_val": 100,
+  "num_test": 100,
+  "seed": 42,
+  "ratios": {
+    "train": 0.8,
+    "val": 0.1,
+    "test": 0.1
+  },
+  "raw_path": "data\\raw\\dataset_raw.jsonl",
+  "processed_dir": "data\\processed"
+}

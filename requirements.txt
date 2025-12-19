@@ -1,0 +1,27 @@
+# Install a CUDA-enabled PyTorch build FIRST (recommended), then:
+#   pip install -r requirements.txt
+#
+# For PyTorch install commands see README.md.
+
+transformers>=4.45.0
+accelerate>=0.34.0
+datasets>=2.20.0
+peft>=0.12.0
+trl>=0.10.0
+
+# BitsAndBytes / QLoRA
+bitsandbytes>=0.43.3; platform_system != "Windows"
+bitsandbytes-windows>=0.37.5; platform_system == "Windows"
+
+# Logging
+tensorboard>=2.17.0
+
+# Eval + utilities
+evaluate>=0.4.3
+rouge-score>=0.1.2
+pyyaml>=6.0.2
+tqdm>=4.66.5
+numpy>=1.26.0
+packaging>=24.1
+safetensors>=0.4.5
+sentencepiece>=0.2.0
